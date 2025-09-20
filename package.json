@@ -1,0 +1,17 @@
+{
+  "name": "cst-department-website",
+  "version": "1.0.0",
+  "description": "Computer Science and Technology Department Website - Sasi Institute of Technology & Engineering",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000",
+    "build": "echo 'Build completed'",
+    "dev": "npx live-server --port=3000 --open"
+  },
+  "keywords": ["cst", "department", "website", "sasi", "technology"],
+  "author": "CST Department",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
